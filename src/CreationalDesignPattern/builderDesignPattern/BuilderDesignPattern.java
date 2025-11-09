@@ -15,7 +15,7 @@ public class BuilderDesignPattern {
     //Create immutable objects.
     //Create object where the variable initialization order does not matter.
     public static void main(String[] args) {
-        Employee employee = new Employee.EmployeeBuilder()
+        Employee employee = new Employee.EmployeeBuilder()//for this we can have a static method that returns the object of builder class.
                 .setName("Amit")
                 .setEmailId("amitkumar.pandey052001@gmail.com")
                 .build();
@@ -35,5 +35,9 @@ public class BuilderDesignPattern {
 
         System.out.println(employee);
         System.out.println(employee1);
+
+        //String builder is a good example.
+        //Session factory in hibernate.
+        //Criteria query builder in hibernate.
     }
 }
