@@ -1,5 +1,5 @@
 package CreationalDesignPattern.factoryDesignPattern;
-
+//This is an example of method factory design pattern.
 public class BankingAccountFactory {
     public static BankingApplication getBankingApplication(String accountType) {
         if (accountType.equalsIgnoreCase("Default")) {
